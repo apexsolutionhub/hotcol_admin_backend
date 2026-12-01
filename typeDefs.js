@@ -261,7 +261,7 @@ export const typeDefs = gql`
     operationalSnapshot: TenantOperationalSnapshot!
     cafeOrderMode: String!
     cafeOrderModeHistory: JSON
-    """Apex permit: HotCol Waiter ordering for CafÃ© and Restaurant properties."""
+    """Apex permit: HostPilot Waiter ordering for CafÃ© and Restaurant properties."""
     waiterOrderingEnabled: Boolean!
     """Apex: cafÃ© HR uses dedicated HR Manager role when true."""
     hrSoloManagerEnabled: Boolean!
@@ -296,7 +296,7 @@ export const typeDefs = gql`
     lastMessage: FeedbackMessageRow
   }
 
-  """Every property on HotCol â€” with thread info when a chat exists."""
+  """Every property on HostPilot â€” with thread info when a chat exists."""
   type FeedbackDirectoryRow {
     tinNumber: String!
     hotelDisplayName: String!
@@ -457,7 +457,7 @@ export const typeDefs = gql`
     updateTenantCafeOrderMode(tinNumber: String!, cafeOrderMode: String!): Boolean!
     """Apex-only: replace tenant property logo (Cloudinary URL). Does not change name, TIN, or business type."""
     updateTenantLogo(tinNumber: String!, logoUrl: String!): Boolean!
-    """Apex-only: permit HotCol Waiter ordering for a CafÃ© and Restaurant property."""
+    """Apex-only: permit HostPilot Waiter ordering for a CafÃ© and Restaurant property."""
     setTenantWaiterOrderingEnabled(tinNumber: String!, enabled: Boolean!): Boolean!
     """Apex-only: cafÃ© solo HR Manager role (vs Admin-hosted HR)."""
     setTenantHrSoloManagerEnabled(tinNumber: String!, enabled: Boolean!): Boolean!

@@ -104,7 +104,7 @@ app.use((req, res, next) => {
     .then((middleware) => middleware(req, res, next))
     .catch((error) => {
       const message = publicStartError(error);
-      console.error("[HotCol Apex API] /graphql:", error);
+      console.error("[HostPilot Apex API] /graphql:", error);
       if (!res.headersSent) {
         res.status(503).json({ errors: [{ message }] });
       }
